@@ -1,0 +1,360 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  /*containerសម្រាប់ខ្ចប់អ្វីដែរចង់ដាក់ជាដំ */
+  width: 90%;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.announcement {
+  grid-column: 1 / -1; /* span ពេញ grid */
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 12px; /*announcement សម្រាប់ធ្វើការបង្ហាញអ្វីសំខាន់លើproduct*/
+  font-size: 14px;
+  margin: 10px 0;
+}
+.announcement {
+  /* border-radius: 8px; */
+  font-weight: bold;
+}
+
+/* Navbar */
+.navbar {
+  /*navbar ទុកតុបតែងក្បាលទំព័រ*/
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.navbar a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.logo img {
+  max-width: 100%;
+  width: 120px;
+}
+
+.right {
+  display: flex;
+  align-items: center; /* ធ្វើ​​ icon អោយស្មើគ្នា */
+  gap: 15px;
+}
+.right input {
+  padding: 6px 10px;
+  height: 30px;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Top Bar */
+.top-bar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.top-bar .tags {
+  display: flex;
+  gap: 10px; /* gap សម្រាប់ដកឃ្លា */
+  flex-wrap: wrap;
+}
+
+.top-bar span,
+.top-bar button {
+  font-size: 14px;
+}
+
+.top-bar .tags span {
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px; /*ធ្វើអោយជ្រុងមានរៀងមូល*/
+  background: white;
+}
+
+.filter,
+.sort {
+  padding: 6px 12px;
+  border: 1px solid black;
+  background: white;
+  cursor: pointer;
+}
+
+.summer-hero {
+  height: 400px;
+  background: url("./img/cocoplan.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  margin: 20px;
+}
+
+.content {
+  color: white;
+}
+
+.brands {
+  font-size: 12px;
+  opacity: 0.8;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 60px;
+  letter-spacing: 2px;
+}
+
+p {
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+small {
+  font-size: 12px;
+}
+
+/* Polaroid */
+.polaroids {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.polaroid {
+  width: 140px;
+  height: 180px;
+  background: white;
+  padding: 5px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.polaroid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Rotate effect */
+.polaroid:nth-child(1) {
+  transform: rotate(10deg) translateX(-100px);
+}
+.polaroid:nth-child(2) {
+  transform: rotate(6deg) translateX(-90px);
+}
+.polaroid:nth-child(3) {
+  transform: rotate(-6deg) translateX(90px);
+}
+.polaroid:nth-child(4) {
+  transform: rotate(-10deg) translateX(100px);
+}
+
+/* Grid Container */
+.product-grid {
+  width: 1000px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 equal-width columns */
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Product Card */
+.product-card {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+/* Image Container */
+.image-container {
+  position: relative; /* sticky -> relative */
+  width: 100%;
+  height: 500px;
+  padding-top: 100%; /* square ratio */
+  /* overflow: hidden; */
+}
+.image-container img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill; /*fill box */
+}
+
+/* Vertical Tag */
+.vertical-tag {
+  position: absolute;
+  bottom: 10px;
+  right: -60px;
+  transform: translateY(-50%) rotate(-90deg);
+  padding: 5px 50px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* Product Info */
+.product-info {
+  padding: 10px 15px;
+}
+
+/* Price Row */
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: bold;
+  color: #e53030;
+}
+
+.wishlist-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: black;
+}
+
+/* Product Name */
+.product-name {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+/* Color Swatches */
+.swatches {
+  display: flex;
+  gap: 6px;
+}
+
+.swatch {
+  width: 20px;
+  height: 20px;
+  border-radius: 20%; /* ជ្រុងព័ទ្ធ */
+  border: 1px solid #999;
+}
+
+/* footer */
+/* កំណត់ Font និងទម្រង់ទូទៅ */
+.footer-container {
+  width: 100%;
+  padding: 40px 0;
+  background-color: #fff;
+  border-top: 1px solid #eee;
+}
+
+/* កំណត់ Container ឱ្យនៅកណ្តាល និងមានទំហំច្បាស់លាស់ */
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between; /* ធ្វើឱ្យ Column នីមួយៗឃ្លាតពីគ្នាស្មើៗគ្នា */
+  gap: 20px;
+  padding: 0 20px;
+}
+
+.footer-section {
+  flex: 1; /* ធ្វើឱ្យ Column ទាំងអស់មានទំហំស្មើគ្នា */
+}
+
+.footer-section h3 {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+/* ផ្នែកខាងក្រោម (Payment Methods) */
+.footer-bottom {
+  max-width: 1200px;
+  margin: 30px auto 0;
+  padding: 0 20px;
+}
+
+.footer-bottom h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.payment-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.payment-icons img {
+  height: 30px; /* កំណត់កម្ពស់ Logo ឱ្យស្មើគ្នា */
+  object-fit: contain;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+@media (min-width: 1024px) and (max-width: 1440px) {
+  .product-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .summer-hero .polaroid {
+    width: 180px;
+    height: 220px;
+  }
+
+  .navbar .left a,
+  .navbar .right a {
+    margin: 0 12px;
+  }
+}
